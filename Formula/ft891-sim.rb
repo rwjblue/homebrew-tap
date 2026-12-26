@@ -1,26 +1,26 @@
 class Ft891Sim < Formula
   desc "Clean-room Rust simulator, TUI, and real-time station bridge for the Yaesu FT-891"
   homepage "https://github.com/rwjblue/ft891-sim"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/rwjblue/ft891-sim/releases/download/v0.2.0/ft891-sim-v0.2.0-darwin-arm64.tar.gz"
-      sha256 "ef023aaba1ec7f7f6e4372d6ef90089464131544e6958e6c8477b7db2ccedc03"
+      url "https://github.com/rwjblue/ft891-sim/releases/download/v0.2.1/ft891-sim-v0.2.1-darwin-arm64.tar.gz"
+      sha256 "59197a99c23439b919c3eb2250ad3ca977dd3787177c9d2463b2fc3611a5fea2"
     else
-      url "https://github.com/rwjblue/ft891-sim/releases/download/v0.2.0/ft891-sim-v0.2.0-darwin-x64.tar.gz"
-      sha256 "1782e6ea10684839028fa3cdc7f3bf2c215a12cce9a70065f97d2ccb62ff33b4"
+      url "https://github.com/rwjblue/ft891-sim/releases/download/v0.2.1/ft891-sim-v0.2.1-darwin-x64.tar.gz"
+      sha256 "13ce1005cb0fa8a4262bfd6fea6587adeb5b8be1970e091d8d1e46d419f6efa0"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/rwjblue/ft891-sim/releases/download/v0.2.0/ft891-sim-v0.2.0-linux-arm64-gnu.tar.gz"
-      sha256 "23c3ea44903a34608adff3a1ba65cbc09eb561708d21107de30e3c1ea965f11b"
+      url "https://github.com/rwjblue/ft891-sim/releases/download/v0.2.1/ft891-sim-v0.2.1-linux-arm64-gnu.tar.gz"
+      sha256 "236ff392d3e1f44f76949945becea010ce0a74821afb3647eb069ef1ad7f479d"
     else
-      url "https://github.com/rwjblue/ft891-sim/releases/download/v0.2.0/ft891-sim-v0.2.0-linux-x64-gnu.tar.gz"
-      sha256 "6a25e1a411501d0a4cecaef31ae27d3644b3e6e523fbcdeb24c1c73d05283fdd"
+      url "https://github.com/rwjblue/ft891-sim/releases/download/v0.2.1/ft891-sim-v0.2.1-linux-x64-gnu.tar.gz"
+      sha256 "c93d934f1b23ee5ae0e974ce98d1af182b36ad9580ff3522d856a905d0f8f226"
     end
   end
 
